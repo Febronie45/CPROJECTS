@@ -132,8 +132,8 @@ void playGame(string word)
     int attempts = 6;
     int wrong = 0;
 
-    int timeLimit = 60;
-    int remainingTime = 60;
+    int timeLimit = 180;
+    int remainingTime = 180;
 
     bool won = false;
 
@@ -155,7 +155,7 @@ void playGame(string word)
     cout << "Attempts remaining: " << attempts;
 
     gotoxy(0, 13);
-    cout << "Time remaining: 60 seconds";
+    cout << "Time remaining: 180 seconds";
 
     gotoxy(0, 16);
     cout << "Enter a letter: ";
@@ -338,7 +338,7 @@ int main()
         "school",
         "keyboard",
         "internet",
-        "rwanda",
+        "Rwanda",
         "software",
         "engineering",
         "database",
